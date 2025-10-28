@@ -1,0 +1,9 @@
+/home/miguel/eclipse-workspace/pIPNfw/src/main/java/base/BaseTest.java
+/home/miguel/eclipse-workspace/pIPNfw/src/main/java/pageEvents/HomePageEvents.java
+/home/miguel/eclipse-workspace/pIPNfw/src/main/java/pageEvents/LoginPageEvents.java
+/home/miguel/eclipse-workspace/pIPNfw/src/main/java/pageObjects/HomePageElements.java
+/home/miguel/eclipse-workspace/pIPNfw/src/main/java/pageObjects/LoginPageElements.java
+/home/miguel/eclipse-workspace/pIPNfw/src/main/java/utils/Constants.java
+/home/miguel/eclipse-workspace/pIPNfw/src/main/java/utils/ElementFetch.java
+/home/miguel/eclipse-workspace/pIPNfw/src/main/java/utils/RetryAnalizer.java
+/home/miguel/eclipse-workspace/pIPNfw/src/main/java/utils/SuiteListener.java
